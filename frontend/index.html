@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TourService - Организация экскурсий и туров</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.html">TourService</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="tours.html">Экскурсии</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Герой-секция -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Откройте для себя мир с нами</h1>
+            <p>Уникальные экскурсии и туры от профессиональных гидов</p>
+            <a href="tours.html" class="cta-button">Смотреть все экскурсии</a>
+        </div>
+    </section>
+
+    <!-- Популярные туры -->
+    <section class="featured-tours">
+        <div class="container">
+            <h2>Популярные экскурсии</h2>
+            <div class="tours-grid">
+                <!-- Тур 1 -->
+                <div class="tour-card">
+                    <img src="/api/placeholder/300/200" alt="Исторический центр Москвы">
+                    <div class="tour-info">
+                        <h3>Исторический центр Москвы</h3>
+                        <p class="tour-description">Пешеходная экскурсия по Красной площади и Китай-городу</p>
+                        <div class="tour-meta">
+                            <span class="price">2500 ₽</span>
+                            <span class="duration">3 часа</span>
+                        </div>
+                        <button class="book-button">Забронировать</button>
+                    </div>
+                </div>
+
+                <!-- Тур 2 -->
+                <div class="tour-card">
+                    <img src="/api/placeholder/300/200" alt="Третьяковская галерея">
+                    <div class="tour-info">
+                        <h3>Третьяковская галерея</h3>
+                        <p class="tour-description">Шедевры русского искусства от древних икон до Репина</p>
+                        <div class="tour-meta">
+                            <span class="price">1800 ₽</span>
+                            <span class="duration">2.5 часа</span>
+                        </div>
+                        <button class="book-button">Забронировать</button>
+                    </div>
+                </div>
+
+                <!-- Тур 3 -->
+                <div class="tour-card">
+                    <img src="/api/placeholder/300/200" alt="Непарадный Петербург">
+                    <div class="tour-info">
+                        <h3>Непарадный Петербург</h3>
+                        <p class="tour-description">Дворы-колодцы и граффити Северной столицы</p>
+                        <div class="tour-meta">
+                            <span class="price">2200 ₽</span>
+                            <span class="duration">2.5 часа</span>
+                        </div>
+                        <button class="book-button">Забронировать</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 TourService. Все права защищены.</p>
+        </div>
+    </footer>
+    <!-- Модальное окно бронирования -->
+<div id="bookingModal" class="modal">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <h2>Бронирование экскурсии</h2>
+        <form id="bookingForm" onsubmit="return handleBookingForm(event)">
+            <div class="form-group">
+                <label for="modalTourTitle">Экскурсия:</label>
+                <div id="modalTourTitle" class="tour-title-display"></div>
+            </div>
+            <div class="form-group">
+                <label for="modalTourPrice">Стоимость:</label>
+                <div id="modalTourPrice" class="tour-price-display"></div>
+            </div>
+            <div class="form-group">
+                <label for="customerName">Ваше имя:</label>
+                <input type="text" id="customerName" required>
+            </div>
+            <div class="form-group">
+                <label for="customerEmail">Email:</label>
+                <input type="email" id="customerEmail" required>
+            </div>
+            <div class="form-group">
+                <label for="bookingDate">Дата экскурсии:</label>
+                <input type="date" id="bookingDate" required>
+            </div>
+            <div class="form-group">
+                <label for="participants">Количество участников:</label>
+                <select id="participants" required>
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5+</option>
+                </select>
+            </div>
+            <button type="submit" class="submit-button">Забронировать</button>
+        </form>
+    </div>
+</div>
+
+<script src="js/modal.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

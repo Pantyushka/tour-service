@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Все экскурсии - TourService</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.html">TourService</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="tours.html">Экскурсии</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="tours-page">
+        <div class="container">
+            <h1>Все экскурсии</h1>
+            <div class="filters">
+                <select id="city-filter">
+                    <option value="">Все города</option>
+                    <option value="Москва">Москва</option>
+                    <option value="Петербург">Санкт-Петербург</option>
+                </select>
+                <select id="price-filter">
+                    <option value="">Любая цена</option>
+                    <option value="0-2000">До 2000 ₽</option>
+                    <option value="2000-3000">2000-3000 ₽</option>
+                    <option value="3000+">От 3000 ₽</option>
+                </select>
+            </div>
+            
+            <div class="tours-grid" id="tours-container">
+                <!-- Туры будут загружаться через JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 TourService. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="js/tours.js"></script>
+</body>
+</html><!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Все экскурсии - TourService</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.html">TourService</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="tours.html">Экскурсии</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="tours-page">
+        <div class="container">
+            <h1>Все экскурсии</h1>
+            <div class="filters">
+                <select id="city-filter">
+                    <option value="">Все города</option>
+                    <option value="Москва">Москва</option>
+                    <option value="Петербург">Санкт-Петербург</option>
+                </select>
+                <select id="price-filter">
+                    <option value="">Любая цена</option>
+                    <option value="0-2000">До 2000 ₽</option>
+                    <option value="2000-3000">2000-3000 ₽</option>
+                    <option value="3000+">От 3000 ₽</option>
+                </select>
+            </div>
+            
+            <div class="tours-grid" id="tours-container">
+                <!-- Туры будут загружаться через JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 TourService. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="js/tours.js"></script>
+    <div id="bookingModal" class="modal">
+        <!-- Тот же код модального окна что и выше -->
+    </div>
+    
+    <script src="js/modal.js"></script>
+    <script src="js/tours.js"></script>
+</body>
+</html>
